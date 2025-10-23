@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "sku": "TAL-001",
+      "name": "Taladro 500W",
+      "price": 1299.99,
+      "stock": 10
+    },
+    {
+      "sku": "CLV-002",
+      "name": "Clavo x1000",
+      "price": 49.5,
+      "stock": 200
+    },
+    {
+      "sku": "SRT-003",
+      "name": "Sierra de mano",
+      "price": 399.0,
+      "stock": 5
+    },
+    {
+      "sku": "MRT-004",
+      "name": "Martillo de acero",
+      "price": 250.75,
+      "stock": 15
+    },
+    {
+      "sku": "DSP-005",
+      "name": "Destornillador plano",
+      "price": 85.99,
+      "stock": 40
+    }
+  ]
+}

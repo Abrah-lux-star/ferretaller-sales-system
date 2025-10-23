@@ -1,0 +1,15 @@
+{
+  "ventas": [
+    {
+      "order_id": "e8b8fe2f-53e0-4aaf-b867-de9d6271a227",
+      "items": [
+        {
+          "sku": "CLV-002",
+          "quantity": 3
+        }
+      ],
+      "total": 148.5,
+      "created_at": "2025-10-23T20:49:43.360984"
+    }
+  ]
+}
